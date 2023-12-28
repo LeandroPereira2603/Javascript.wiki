@@ -5,7 +5,8 @@ the first code in javascript !
 * tipagem dinâmica 
 * tipagem fraca 
 
+Exemplo :
 
-eXEMPLO :
-
-`console.log('hello , world ');`
+```javascript
+console.log('Hello , world !!!');
+```
