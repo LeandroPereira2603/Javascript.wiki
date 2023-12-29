@@ -1,6 +1,6 @@
 Welcome to the Javascript wiki!
 
-#Fontes
+# Fontes
 
 * Book : Guia definitivo javascript 
 * Curso : canal - curso em video 
