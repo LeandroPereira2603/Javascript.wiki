@@ -1,4 +1,4 @@
-## Criar uma variável 
+## Criar variável 
 
 ```javascript 
   
