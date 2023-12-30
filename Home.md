@@ -6,7 +6,7 @@ Welcome to the Javascript wiki!
 * Book : O Guia definitivo javascript  David Flanagan , parei na pág 80
 
 ## 🔍pesquisas
-* wikipédia
+* [wikipédia](https://pt.wikipedia.org/)
 * [W3School](https://www.w3schools.com/)
 
 ## 🏫 cursos
