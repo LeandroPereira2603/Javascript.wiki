@@ -1,7 +1,7 @@
-## Criar variável 
+## 
 
 ```javascript 
-  
+  //Criar variável 
   var n = 30 ;
   var x = 3.7 ;
   var nome = "Leandro";
