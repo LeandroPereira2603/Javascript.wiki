@@ -7,7 +7,7 @@ Welcome to the Javascript wiki!
 
 ## 🔍pesquisas
 * wikipédia
-* 3wschoool
+* [W3School](https://www.w3schools.com/)
 
 ## 🏫 cursos
 * Curso : canal - curso em video 
