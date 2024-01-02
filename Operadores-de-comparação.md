@@ -1,3 +1,5 @@
+Operadores de comparação  : Os operadores de comparaçôes compara seus operandos , a retorna o valor lógico ( == , === , != , !== )
+
 ```javascript
 
 if (true == “true”) //retorna true
