@@ -1,4 +1,4 @@
-Operadores relacionais : são operadores que relaciona uma com a outra ( > , < < >= , <= ,!= , == , ==== )
+Operadores relacionais : são operadores que relaciona uma com a outra ( > , < , >= , <= ,!= , == , ==== )
 
 ```javascript
 
