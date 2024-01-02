@@ -1,6 +1,5 @@
 
 
-## Declaração de variável 
 para que o programa a reconheça e atribuir algo a ela , para que o programa saiba que valor estamos armazenando na variável .
 
 ```javascript 
