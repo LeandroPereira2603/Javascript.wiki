@@ -20,4 +20,4 @@ var mod = n % 2  ;
 
 console.log(" Resto da divisão de "+n+" / 2 é  = "+mod);
 
-```javascript
+```
