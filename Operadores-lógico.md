@@ -1,3 +1,6 @@
+
+Operadores de lógica : são operadores para verificar a lógica ( AND : e , OR : OU , NOT : negação )
+
 ```javascript
 
 // O código a seguir mostra exemplos do operador && (E lógico).
