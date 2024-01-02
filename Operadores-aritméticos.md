@@ -1,4 +1,9 @@
 
+
+Operadores aritmético : São operadores para calcular ( + , - , * , / , % )
+
+
+
 ```javascript
 // Operadores aritméticos 
 
